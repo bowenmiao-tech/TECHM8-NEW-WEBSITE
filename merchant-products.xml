@@ -5,6 +5,74 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
+      <g:id>110491608</g:id>
+      <title>REMAX RPP-26 20000mAh Fast Charging Power Bank- Black</title>
+      <description>REMAX RPP-26 20000mAh Fast Charging Power Bank- Black available for online and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/remax-rpp-26-20000mah-fast-charging-power-bank-black/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/04-image-4.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/01-2.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/02-4.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/03-5.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/05-image-5.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>69.95 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>REMAX</g:brand>
+      <g:gtin>69548512215738</g:gtin>
+    </item>
+    <item>
+      <g:id>7160003188</g:id>
+      <title>C28 FM Transmitter</title>
+      <description>C28 FM Transmitter available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/c28-fm-transmitter/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946281745-756b4189.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946280298-882f62c7.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946283322-6e4b6f71.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946284508-5aa68470.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946285808-88d86af8.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>39.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KWD</g:brand>
+
+    </item>
+    <item>
+      <g:id>TM8-CAR-6034</g:id>
+      <title>Replacement Metal Plate for Magnetic Phone Holders</title>
+      <description>Mount Accessory. Magnetic phone holders.</description>
+      <link>https://www.techm8australia.com/products/tm8-car-6034/</link>
+      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/163269828142455744.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>5.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Generic</g:brand>
+      <g:gtin>2988000060348</g:gtin>
+    </item>
+    <item>
+      <g:id>TM8-CCH-9322</g:id>
+      <title>K28 USB-A + USB-C Car Charger</title>
+      <description>USB-A + USB-C Car Charger. For standard 12V/24V vehicle power sockets.</description>
+      <link>https://www.techm8australia.com/products/tm8-cch-9322/</link>
+      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/0.20039600%201725522934.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>35.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Generic</g:brand>
+      <g:gtin>2986000093229</g:gtin>
+    </item>
+    <item>
+      <g:id>TM8-CAR-6606</g:id>
+      <title>WEKOME WP-U203 Car Phone Holder</title>
+      <description>Car Phone Holder. Universal smartphones.</description>
+      <link>https://www.techm8australia.com/products/tm8-car-6606/</link>
+      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/165118852942456317.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>85.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>WEKOME</g:brand>
+      <g:gtin>2988000066067</g:gtin>
+    </item>
+    <item>
       <g:id>59065</g:id>
       <title>1M Ultra Tough Lightning Cable</title>
       <description>1M ULTRA TOUGH MICRO-USB CABLE available for online order and warehouse dispatch.</description>
@@ -27,22 +95,6 @@
       <g:price>35.95 AUD</g:price>
       <g:condition>new</g:condition>
       <g:brand>WEKOME</g:brand>
-
-    </item>
-    <item>
-      <g:id>7160003188</g:id>
-      <title>C28 FM Transmitter</title>
-      <description>C28 FM Transmitter available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/c28-fm-transmitter/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946281745-756b4189.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946280298-882f62c7.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946283322-6e4b6f71.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946284508-5aa68470.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/c28-fm-transmitter/1778946285808-88d86af8.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>KWD</g:brand>
 
     </item>
     <item>
@@ -168,18 +220,6 @@
       <g:condition>new</g:condition>
       <g:brand>REMAX</g:brand>
       <g:gtin>69548512215677</g:gtin>
-    </item>
-    <item>
-      <g:id>TM8-CAR-6034</g:id>
-      <title>Replacement Metal Plate for Magnetic Phone Holders</title>
-      <description>Mount Accessory. Magnetic phone holders.</description>
-      <link>https://www.techm8australia.com/products/tm8-car-6034/</link>
-      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/163269828142455744.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>5.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Generic</g:brand>
-      <g:gtin>2988000060348</g:gtin>
     </item>
     <item>
       <g:id>8830389</g:id>
@@ -476,18 +516,6 @@
       <g:gtin>6941027651551</g:gtin>
     </item>
     <item>
-      <g:id>TM8-CAR-6606</g:id>
-      <title>WEKOME WP-U203 Car Phone Holder</title>
-      <description>Car Phone Holder. Universal smartphones.</description>
-      <link>https://www.techm8australia.com/products/tm8-car-6606/</link>
-      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/165118852942456317.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>85.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>WEKOME</g:brand>
-      <g:gtin>2988000066067</g:gtin>
-    </item>
-    <item>
       <g:id>7732445-2</g:id>
       <title>Remax 2.4A Universal Travel Adaptor RP-U23</title>
       <description>Remax 2.4A Universal Travel Adaptor RP-U23 available for online order and warehouse dispatch.</description>
@@ -671,22 +699,6 @@
       <g:condition>new</g:condition>
       <g:brand>OZTECHM8</g:brand>
 
-    </item>
-    <item>
-      <g:id>110491608</g:id>
-      <title>REMAX RPP-26 20000mAh Fast Charging Power Bank- Black</title>
-      <description>REMAX RPP-26 20000mAh Fast Charging Power Bank- Black available for online and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/remax-rpp-26-20000mah-fast-charging-power-bank-black/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/04-image-4.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/01-2.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/02-4.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/03-5.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/remax-rpp-26-20000mah-fast-charging-power-bank-black/05-image-5.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>69.95 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>REMAX</g:brand>
-      <g:gtin>69548512215738</g:gtin>
     </item>
     <item>
       <g:id>TM8-MAC-M2-85W</g:id>
@@ -1094,18 +1106,6 @@
       <g:condition>new</g:condition>
       <g:brand>REMAX</g:brand>
 
-    </item>
-    <item>
-      <g:id>TM8-CCH-9322</g:id>
-      <title>K28 USB-A + USB-C Car Charger</title>
-      <description>USB-A + USB-C Car Charger. For standard 12V/24V vehicle power sockets.</description>
-      <link>https://www.techm8australia.com/products/tm8-cch-9322/</link>
-      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/0.20039600%201725522934.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>35.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Generic</g:brand>
-      <g:gtin>2986000093229</g:gtin>
     </item>
     <item>
       <g:id>TM8-CCH-7588</g:id>
