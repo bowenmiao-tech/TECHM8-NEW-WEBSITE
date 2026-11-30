@@ -1,9 +1,42 @@
 {
-  "catalog_updated_at": "2026-11-29T04:50:04.289592+00:00",
+  "catalog_updated_at": "2026-11-30T06:18:21.466368+00:00",
   "total_products": 189,
   "indexable_products": 133,
   "limited_products": 56,
   "products": [
+    {
+      "id": 2036,
+      "slug": "repairdesk-accessory-11069-usb-c-wekome-yb03-wired-earphone",
+      "name": "USB-C WEKOME YB03 Wired Earphone",
+      "indexable": false,
+      "score": 65,
+      "blockers": [
+        "description-under-40-characters"
+      ],
+      "warnings": []
+    },
+    {
+      "id": 1717,
+      "slug": "tm8-cch-6575",
+      "name": "35W USB-C + Dual USB-A Car Charger - Black",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
+    {
+      "id": 67,
+      "slug": "wekome-wp-c53-car-charger",
+      "name": "WEKOME WP-C53 Car Charger",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
     {
       "id": 26,
       "slug": "remax-rpp-26-20000mah-fast-charging-power-bank-black",
@@ -166,17 +199,6 @@
       "warnings": []
     },
     {
-      "id": 2036,
-      "slug": "repairdesk-accessory-11069-usb-c-wekome-yb03-wired-earphone",
-      "name": "USB-C WEKOME YB03 Wired Earphone",
-      "indexable": false,
-      "score": 65,
-      "blockers": [
-        "description-under-40-characters"
-      ],
-      "warnings": []
-    },
-    {
       "id": 1583,
       "slug": "tm8-car-6660",
       "name": "Magnetic Dashboard and Air Vent Car Phone Holder",
@@ -326,17 +348,6 @@
       "id": 99,
       "slug": "1m-ultra-tough-type-c-to-type-c-cable",
       "name": "1M Ultra Tough USB-C to USB-C Cable",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
-    },
-    {
-      "id": 1717,
-      "slug": "tm8-cch-6575",
-      "name": "35W USB-C + Dual USB-A Car Charger - Black",
       "indexable": true,
       "score": 92,
       "blockers": [],
@@ -626,17 +637,6 @@
       "score": 100,
       "blockers": [],
       "warnings": []
-    },
-    {
-      "id": 67,
-      "slug": "wekome-wp-c53-car-charger",
-      "name": "WEKOME WP-C53 Car Charger",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
     },
     {
       "id": 89,

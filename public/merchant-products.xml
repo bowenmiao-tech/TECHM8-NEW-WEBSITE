@@ -5,6 +5,31 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
+      <g:id>TM8-CCH-6575</g:id>
+      <title>35W USB-C + Dual USB-A Car Charger - Black</title>
+      <description>35W 3-Port Car Charger. For standard 12V/24V vehicle power sockets.</description>
+      <link>https://www.techm8australia.com/products/tm8-cch-6575/</link>
+      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/166988051142456286.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>35.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Generic</g:brand>
+      <g:gtin>2986000065752</g:gtin>
+    </item>
+    <item>
+      <g:id>110541619</g:id>
+      <title>WEKOME WP-C53 Car Charger</title>
+      <description>WEKOME WP-C53 Car Charger available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/wekome-wp-c53-car-charger/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wp-c53-car-charger/1778507799887-34d4260f.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wp-c53-car-charger/1778507845468-c088501a.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>39.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>WEKOME</g:brand>
+      <g:gtin>6941027651551</g:gtin>
+    </item>
+    <item>
       <g:id>110491608</g:id>
       <title>REMAX RPP-26 20000mAh Fast Charging Power Bank- Black</title>
       <description>REMAX RPP-26 20000mAh Fast Charging Power Bank- Black available for online and warehouse dispatch.</description>
@@ -232,18 +257,6 @@
       <g:condition>new</g:condition>
       <g:brand>OZTECHM8</g:brand>
 
-    </item>
-    <item>
-      <g:id>TM8-CCH-6575</g:id>
-      <title>35W USB-C + Dual USB-A Car Charger - Black</title>
-      <description>35W 3-Port Car Charger. For standard 12V/24V vehicle power sockets.</description>
-      <link>https://www.techm8australia.com/products/tm8-cch-6575/</link>
-      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/166988051142456286.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>35.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Generic</g:brand>
-      <g:gtin>2986000065752</g:gtin>
     </item>
     <item>
       <g:id>697105026670</g:id>
@@ -501,19 +514,6 @@
       <g:condition>new</g:condition>
       <g:brand>REMAX</g:brand>
       <g:gtin>6954851256243</g:gtin>
-    </item>
-    <item>
-      <g:id>110541619</g:id>
-      <title>WEKOME WP-C53 Car Charger</title>
-      <description>WEKOME WP-C53 Car Charger available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/wekome-wp-c53-car-charger/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wp-c53-car-charger/1778507799887-34d4260f.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wp-c53-car-charger/1778507845468-c088501a.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>WEKOME</g:brand>
-      <g:gtin>6941027651551</g:gtin>
     </item>
     <item>
       <g:id>7732445-2</g:id>
