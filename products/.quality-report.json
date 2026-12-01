@@ -1,9 +1,20 @@
 {
-  "catalog_updated_at": "2026-11-30T06:18:21.466368+00:00",
+  "catalog_updated_at": "2026-12-01T01:26:36.693739+00:00",
   "total_products": 189,
   "indexable_products": 133,
   "limited_products": 56,
   "products": [
+    {
+      "id": 2149,
+      "slug": "repairdesk-misc-10854-magsafe-silicone-phone-grip-black",
+      "name": "MagSafe Silicone Phone Grip - Black",
+      "indexable": false,
+      "score": 65,
+      "blockers": [
+        "description-under-40-characters"
+      ],
+      "warnings": []
+    },
     {
       "id": 2036,
       "slug": "repairdesk-accessory-11069-usb-c-wekome-yb03-wired-earphone",
@@ -142,17 +153,6 @@
       "score": 65,
       "blockers": [
         "template-placeholder-content"
-      ],
-      "warnings": []
-    },
-    {
-      "id": 2149,
-      "slug": "repairdesk-misc-10854-magsafe-silicone-phone-grip-black",
-      "name": "MagSafe Silicone Phone Grip - Black",
-      "indexable": false,
-      "score": 65,
-      "blockers": [
-        "description-under-40-characters"
       ],
       "warnings": []
     },
