@@ -5,6 +5,18 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
+      <g:id>TM8-CAR-10742</g:id>
+      <title>WEKOME WP-U209 MagSafe Wireless Charging Car Holder</title>
+      <description>Wireless Charging Mount. Universal smartphones.</description>
+      <link>https://www.techm8australia.com/products/tm8-car-10742/</link>
+      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/0.64344700%201759038294.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>65.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>WEKOME</g:brand>
+      <g:gtin>2988000107425</g:gtin>
+    </item>
+    <item>
       <g:id>6941027660096</g:id>
       <title>WEKOME WDC-C33 1.2m USB-C to Lightning Cable</title>
       <description>WEKOME WDC-C33 1.2m USB-C to Lightning Cable available for online order and warehouse dispatch.</description>
@@ -517,18 +529,6 @@
       <g:condition>new</g:condition>
       <g:brand>WEKOME</g:brand>
       <g:gtin>6941027651735</g:gtin>
-    </item>
-    <item>
-      <g:id>TM8-CAR-10742</g:id>
-      <title>WEKOME WP-U209 MagSafe Wireless Charging Car Holder</title>
-      <description>Wireless Charging Mount. Universal smartphones.</description>
-      <link>https://www.techm8australia.com/products/tm8-car-10742/</link>
-      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/0.64344700%201759038294.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>65.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>WEKOME</g:brand>
-      <g:gtin>2988000107425</g:gtin>
     </item>
     <item>
       <g:id>TM8-CAR-6671</g:id>
