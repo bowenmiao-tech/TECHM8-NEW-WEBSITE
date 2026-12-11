@@ -1578,7 +1578,7 @@ const STORE_CHECKOUT_DETAILS = {
     mode: "Click & Collect",
     summary: "Collect from Booval once the team confirms your order is ready.",
     address: "K1/139 Brisbane Rd, Booval QLD 4304",
-    phone: "",
+    phone: "0402 488 903",
     hours: "Mon–Wed, Fri 9:00 AM – 5:00 PM, Thu 9:00 AM – 6:00 PM, Sat 9:00 AM – 4:00 PM, Sun 10:00 AM – 4:00 PM",
     openingHours: [
       ["10:00", "16:00"],

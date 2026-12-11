@@ -1400,6 +1400,7 @@ const LLMS_STORES = [
     name: "Booval",
     path: "/stores/booval.html",
     address: "K1/139 Brisbane Rd, Booval QLD 4304",
+    phone: "+61 402 488 903",
     region: "Ipswich",
   },
 ];
