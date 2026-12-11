@@ -28,6 +28,7 @@ const STORES = [
   { code: "toowong", match: /toowong/i, name: "Toowong", page: "stores/toowong.html" },
   { code: "northlakes", match: /north lakes/i, name: "North Lakes", page: "stores/north-lakes.html" },
   { code: "brassall", match: /brassall/i, name: "Brassall", page: "stores/brassall.html" },
+  { code: "booval", match: /booval/i, name: "Booval", page: "stores/booval.html" },
 ];
 
 const escapeHtml = (value) =>

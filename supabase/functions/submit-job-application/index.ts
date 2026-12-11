@@ -16,6 +16,7 @@ const storeLabels: Record<string, string> = {
   toowong: 'Toowong',
   'north-lakes': 'North Lakes',
   brassall: 'Brassall',
+  booval: 'Booval',
 }
 
 const storeNotificationEmails: Record<string, string> = {
@@ -24,6 +25,7 @@ const storeNotificationEmails: Record<string, string> = {
   toowong: 'techm8.toowong@gmail.com',
   'north-lakes': 'techm8.northlakes@gmail.com',
   brassall: 'techm8.brassall@gmail.com',
+  booval: 'techm8.booval@gmail.com',
 }
 
 // Australian work eligibility, following the Home Affairs subclass naming used

@@ -13,6 +13,18 @@ const weekdays = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Frida
 
 // Trading hours by weekday (0 = Sunday, null = closed).
 const storeOpeningHours: Record<string, { name: string; hours: Array<[string, string] | null> }> = {
+  booval: {
+    name: 'Booval',
+    hours: [
+      ['10:00', '16:00'],
+      ['09:00', '17:00'],
+      ['09:00', '17:00'],
+      ['09:00', '17:00'],
+      ['09:00', '18:00'],
+      ['09:00', '17:00'],
+      ['09:00', '16:00'],
+    ],
+  },
   brassall: {
     name: 'Brassall',
     hours: [

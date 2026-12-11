@@ -90,6 +90,7 @@ if (pageData) {
             <a class="store-switcher__link" href="${linkUrl("stores/toowong.html")}">Toowong</a>
             <a class="store-switcher__link" href="${linkUrl("stores/north-lakes.html")}">North Lakes</a>
             <a class="store-switcher__link" href="${linkUrl("stores/brassall.html")}">Brassall</a>
+            <a class="store-switcher__link" href="${linkUrl("stores/booval.html")}">Booval</a>
           </div>
         </div>
       </div>
@@ -324,7 +325,7 @@ if (pageData) {
           <div class="booking-card">
             <p class="eyebrow">Provider details</p>
             <h2>Who provides this service?</h2>
-            <p>TECHM8 is the trading name of YQM PTY LTD (ABN 12 645 861 463). TECHM8 operates stores in Park Ridge, Fairfield, Toowong, North Lakes and Brassall and provides device repair, product and practical technology support. Service scope, location, timing and price are confirmed after the enquiry is reviewed.</p>
+            <p>TECHM8 is the trading name of YQM PTY LTD (ABN 12 645 861 463). TECHM8 operates stores in Park Ridge, Fairfield, Toowong, North Lakes, Brassall and Booval and provides device repair, product and practical technology support. Service scope, location, timing and price are confirmed after the enquiry is reviewed.</p>
             <p><a href="${linkUrl("stores.html")}">View TECHM8 store contact details</a>.</p>
           </div>
         </div>

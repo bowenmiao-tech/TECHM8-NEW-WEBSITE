@@ -50,7 +50,7 @@ foreach (['db_host', 'db_name', 'db_user', 'db_pass', 'admin_email', 'from_email
 }
 
 $allowedCategories = ['phone', 'computer', 'tablet', 'gaming_console'];
-$allowedStores = ['park-ridge', 'fairfield', 'north-lakes', 'toowong', 'brassall'];
+$allowedStores = ['park-ridge', 'fairfield', 'north-lakes', 'toowong', 'brassall', 'booval'];
 $allowedContactMethods = ['phone', 'email', 'sms'];
 
 $repairCategory = trim((string) ($_POST['repair_category'] ?? ''));
@@ -117,6 +117,7 @@ $storeLabels = [
     'north-lakes' => 'North Lakes',
     'toowong' => 'Toowong',
     'brassall' => 'Brassall',
+    'booval' => 'Booval',
 ];
 
 $categoryLabels = [
@@ -125,6 +126,26 @@ $categoryLabels = [
     'tablet' => 'Tablet',
     'gaming_console' => 'Gaming Console',
 ];
+
+$storeEmailBySlug = [
+    'park-ridge' => 'techm8.parkridge@gmail.com',
+    'fairfield' => 'techm8.fairfield@gmail.com',
+    'north-lakes' => 'techm8.northlakes@gmail.com',
+    'toowong' => 'techm8.toowong@gmail.com',
+    'brassall' => 'techm8.brassall@gmail.com',
+    'booval' => 'techm8.booval@gmail.com',
+];
+
+$configuredStoreEmails = isset($config['store_notification_emails']) && is_array($config['store_notification_emails'])
+    ? $config['store_notification_emails']
+    : [];
+$storeEmail = normalize_booking_email((string) (($configuredStoreEmails[$storeSlug] ?? '') ?: ($storeEmailBySlug[$storeSlug] ?? '')));
+
+function normalize_booking_email($email)
+{
+    $normalized = strtolower(trim((string) $email));
+    return $normalized !== '' && filter_var($normalized, FILTER_VALIDATE_EMAIL) ? $normalized : null;
+}
 
 try {
     $pdo = new PDO(
@@ -199,6 +220,19 @@ try {
     exit;
 }
 
+if ($storeEmail === null) {
+    try {
+        $storeStatement = $pdo->prepare('SELECT email FROM stores WHERE slug = :store_slug LIMIT 1');
+        $storeStatement->execute([':store_slug' => $storeSlug]);
+        $storeRow = $storeStatement->fetch();
+        if ($storeRow) {
+            $storeEmail = normalize_booking_email((string) ($storeRow['email'] ?? ''));
+        }
+    } catch (Throwable $exception) {
+        $storeEmail = null;
+    }
+}
+
 $storeLabel = $storeLabels[$storeSlug] ?? $storeSlug;
 $categoryLabel = $categoryLabels[$repairCategory] ?? $repairCategory;
 
@@ -244,7 +278,17 @@ $headers = [
     'Reply-To: ' . $config['admin_email'],
 ];
 
-@mail($config['admin_email'], $adminSubject, $adminMessage, implode("\r\n", $headers));
+$internalRecipients = [];
+foreach ([$config['admin_email'], $storeEmail, $config['repair_notification_email'] ?? '', 'techm8contact@gmail.com'] as $recipient) {
+    $recipient = strtolower(trim((string) $recipient));
+    if ($recipient !== '' && filter_var($recipient, FILTER_VALIDATE_EMAIL)) {
+        $internalRecipients[$recipient] = true;
+    }
+}
+
+foreach (array_keys($internalRecipients) as $recipient) {
+    @mail($recipient, $adminSubject, $adminMessage, implode("\r\n", $headers));
+}
 @mail($email, $customerSubject, $customerMessage, implode("\r\n", $headers));
 
 echo json_encode([

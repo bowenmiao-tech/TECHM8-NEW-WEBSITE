@@ -18,7 +18,7 @@ Catalog static-page refresh
    - RESEND_API_KEY_BOOKING or RESEND_API_KEY
    - BOOKING_FROM_EMAIL
    - REPAIR_NOTIFICATION_EMAIL (optional extra internal notification recipient)
-   - Optional store overrides: STORE_NOTIFICATION_EMAIL_PARK_RIDGE, STORE_NOTIFICATION_EMAIL_FAIRFIELD, STORE_NOTIFICATION_EMAIL_TOOWONG, STORE_NOTIFICATION_EMAIL_NORTH_LAKES, STORE_NOTIFICATION_EMAIL_BRASSALL
+   - Optional store overrides: STORE_NOTIFICATION_EMAIL_PARK_RIDGE, STORE_NOTIFICATION_EMAIL_FAIRFIELD, STORE_NOTIFICATION_EMAIL_TOOWONG, STORE_NOTIFICATION_EMAIL_NORTH_LAKES, STORE_NOTIFICATION_EMAIL_BRASSALL, STORE_NOTIFICATION_EMAIL_BOOVAL
 4. Deploy the Edge Function in supabase/functions/sync-product-images when you want product photos copied into Supabase Storage instead of using external source URLs.
 5. Run the SQL in supabase/seeds/20260414_techm8_controllers.sql to create the first 5 controller products.
 6. After the products exist, trigger the sync-product-images function once. It will:

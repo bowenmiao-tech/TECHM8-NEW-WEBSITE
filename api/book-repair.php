@@ -50,7 +50,7 @@ foreach (['db_host', 'db_name', 'db_user', 'db_pass', 'admin_email', 'from_email
 }
 
 $allowedCategories = ['phone', 'computer', 'tablet', 'gaming_console'];
-$allowedStores = ['park-ridge', 'fairfield', 'north-lakes', 'toowong', 'brassall'];
+$allowedStores = ['park-ridge', 'fairfield', 'north-lakes', 'toowong', 'brassall', 'booval'];
 $allowedContactMethods = ['phone', 'email', 'sms'];
 
 $repairCategory = trim((string) ($_POST['repair_category'] ?? ''));
@@ -117,6 +117,7 @@ $storeLabels = [
     'north-lakes' => 'North Lakes',
     'toowong' => 'Toowong',
     'brassall' => 'Brassall',
+    'booval' => 'Booval',
 ];
 
 $categoryLabels = [
@@ -132,6 +133,7 @@ $storeEmailBySlug = [
     'north-lakes' => 'techm8.northlakes@gmail.com',
     'toowong' => 'techm8.toowong@gmail.com',
     'brassall' => 'techm8.brassall@gmail.com',
+    'booval' => 'techm8.booval@gmail.com',
 ];
 
 $configuredStoreEmails = isset($config['store_notification_emails']) && is_array($config['store_notification_emails'])

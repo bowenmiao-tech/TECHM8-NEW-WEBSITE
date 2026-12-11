@@ -25,7 +25,7 @@ const corsHeaders = {
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
 }
 
-const STORE_SORT_ORDER = ['park-ridge', 'fairfield', 'toowong', 'north-lakes', 'brassall', 'warehouse-dispatch']
+const STORE_SORT_ORDER = ['park-ridge', 'fairfield', 'toowong', 'north-lakes', 'brassall', 'booval', 'warehouse-dispatch']
 const PRODUCT_IMAGE_BUCKET = 'product-images'
 const SUPER_ADMIN_ROLE = 'super_admin'
 const CATALOG_EDIT_ROLES = new Set([SUPER_ADMIN_ROLE])

@@ -12,6 +12,7 @@ return [
         'north-lakes' => 'techm8.northlakes@gmail.com',
         'toowong' => 'techm8.toowong@gmail.com',
         'brassall' => 'techm8.brassall@gmail.com',
+        'booval' => 'techm8.booval@gmail.com',
     ],
     'repair_notification_email' => 'techm8contact@gmail.com',
     'school_quote_email' => 'techm8contact@gmail.com',

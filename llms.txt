@@ -1,6 +1,6 @@
 # TECHM8 (OZ Tech M8)
 
-> TECHM8 is an Australian device repair and technology accessories business trading as OZ Tech M8, operated by YQM PTY LTD (ABN 12 645 861 463). It runs five walk-in stores in South East Queensland and an online store that ships Australia-wide with click & collect at any store. TECHM8 repairs phones, tablets, computers and game consoles, and sells chargers, cables, power banks, adapters and device accessories. All prices are in Australian dollars (AUD) and include GST.
+> TECHM8 is an Australian device repair and technology accessories business trading as OZ Tech M8, operated by YQM PTY LTD (ABN 12 645 861 463). It runs six walk-in stores in South East Queensland and an online store that ships Australia-wide with click & collect at any store. TECHM8 repairs phones, tablets, computers and game consoles, and sells chargers, cables, power banks, adapters and device accessories. All prices are in Australian dollars (AUD) and include GST.
 
 ## Key facts
 
@@ -19,9 +19,9 @@
 - [Online store](https://www.techm8australia.com/shop.html): Full accessory and parts catalogue with search, filters and prices.
 - [Repairs overview](https://www.techm8australia.com/repairs.html): Repair categories for phones, tablets, computers and consoles.
 - [Book a repair](https://www.techm8australia.com/book-repair.html): Repair request form covering device, fault, store and preferred time.
-- [Store locator](https://www.techm8australia.com/stores.html): Addresses, phone numbers and opening hours for all five stores.
+- [Store locator](https://www.techm8australia.com/stores.html): Addresses, phone numbers and opening hours for all six stores.
 - [Store policy](https://www.techm8australia.com/store-policy.html): Shipping, returns, warranty, payment and privacy terms.
-- [Careers](https://www.techm8australia.com/careers.html): Standing application form for retail sales and repair technician roles at all five stores. Applications are accepted with or without an open role; this is not a current vacancy listing.
+- [Careers](https://www.techm8australia.com/careers.html): Standing application form for retail sales and repair technician roles at all six stores. Applications are accepted with or without an open role; this is not a current vacancy listing.
 
 ## Practical technology guides
 
@@ -40,6 +40,7 @@
 - [TECHM8 Toowong](https://www.techm8australia.com/stores/toowong.html): Ground Level Shop 53, 9 Sherwood Rd, Toowong QLD 4066. Phone +61 485 500 099. Serves the Brisbane area.
 - [TECHM8 North Lakes](https://www.techm8australia.com/stores/north-lakes.html): 1114A N Lakes Drive, North Lakes QLD 4509. Phone +61 482 390 009. Serves the Moreton Bay area.
 - [TECHM8 Brassall](https://www.techm8australia.com/stores/brassall.html): 68 Hunter St, Primewest Brassall Shopping Centre, Brassall QLD 4305. Phone +61 403 999 366. Serves the Ipswich area.
+- [TECHM8 Booval](https://www.techm8australia.com/stores/booval.html): K1/139 Brisbane Rd, Booval QLD 4304. Serves the Ipswich area.
 
 ## Repair services
 

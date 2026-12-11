@@ -694,7 +694,7 @@ function renderBusinessPrerender(data) {
   ${data.seoLead || services ? `<section class="section section--muted"><div class="container business-seo-layout"><div class="business-seo-main"><h2>${escapeHtml(data.seoHeading || data.h1)}</h2>${data.seoLead ? `<p>${escapeHtml(data.seoLead)}</p>` : ""}${services ? `<ul class="business-seo-list">${services}</ul>` : ""}</div>${locations || relatedLinks ? `<aside class="business-seo-aside">${locations ? `<div class="business-seo-card"><h3>${escapeHtml(data.locationHeading || "Service areas")}</h3><div class="business-seo-tags">${locations}</div></div>` : ""}${relatedLinks ? `<div class="business-seo-card"><h3>${escapeHtml(data.relatedHeading || "Related services")}</h3><div class="business-seo-links">${relatedLinks}</div></div>` : ""}</aside>` : ""}</div></section>` : ""}
   <section class="section"><div class="container"><div class="section-heading"><p class="eyebrow">How it works</p><h2>${escapeHtml(data.stepHeading || "A clear support process")}</h2></div><div class="repair-grid">${steps}</div></div></section>
   ${faqs ? `<section class="section section--muted"><div class="container"><div class="section-heading"><p class="eyebrow">Questions</p><h2>${escapeHtml(data.faqHeading || "Frequently asked questions")}</h2></div><div class="business-faq-grid">${faqs}</div></div></section>` : ""}
-  <section class="section"><div class="container"><div class="booking-card"><p class="eyebrow">Provider details</p><h2>Who provides this service?</h2><p>TECHM8 is the trading name of YQM PTY LTD (ABN 12 645 861 463). TECHM8 operates stores in Park Ridge, Fairfield, Toowong, North Lakes and Brassall and provides device repair, product and practical technology support. Service scope, location, timing and price are confirmed after the enquiry is reviewed.</p><p><a href="/stores.html">View TECHM8 store contact details</a>.</p></div></div></section>
+  <section class="section"><div class="container"><div class="booking-card"><p class="eyebrow">Provider details</p><h2>Who provides this service?</h2><p>TECHM8 is the trading name of YQM PTY LTD (ABN 12 645 861 463). TECHM8 operates stores in Park Ridge, Fairfield, Toowong, North Lakes, Brassall and Booval and provides device repair, product and practical technology support. Service scope, location, timing and price are confirmed after the enquiry is reviewed.</p><p><a href="/stores.html">View TECHM8 store contact details</a>.</p></div></div></section>
 </main>`.replace(/^[ \t]+$/gm, "");
 }
 
@@ -839,7 +839,7 @@ function extractRepairPageData(html, file) {
 function genericRepairDirectAnswer(data) {
   return (
     data.directAnswer ||
-    `TECHM8 assesses ${String(data.title || "device repairs").toLowerCase()} at stores in Park Ridge, Fairfield, Toowong, North Lakes and Brassall, Queensland. Repair availability, parts, turnaround time and price are confirmed after the device and fault are identified.`
+    `TECHM8 assesses ${String(data.title || "device repairs").toLowerCase()} at stores in Park Ridge, Fairfield, Toowong, North Lakes, Brassall and Booval, Queensland. Repair availability, parts, turnaround time and price are confirmed after the device and fault are identified.`
   );
 }
 
@@ -922,19 +922,19 @@ function renderGenericRepairJsonLd(data, file) {
 const COMPUTER_REPAIR_METADATA = {
   "laptop": {
     title: "Laptop Repairs Brisbane | Screen, Battery & Charging | TECHM8",
-    description: "Laptop screen, battery, keyboard and charging repairs at TECHM8. Book an assessment in Park Ridge, Fairfield, Toowong, North Lakes or Brassall.",
+    description: "Laptop screen, battery, keyboard and charging repairs at TECHM8. Book an assessment in Park Ridge, Fairfield, Toowong, North Lakes, Brassall or Booval.",
   },
   "pc-tower": {
     title: "Desktop Computer Repairs Brisbane | PC Repairs | TECHM8",
-    description: "Desktop PC power, storage and overheating diagnostics, plus SSD and RAM upgrades. Book at TECHM8 in Brisbane, Logan, North Lakes or Brassall.",
+    description: "Desktop PC power, storage and overheating diagnostics, plus SSD and RAM upgrades. Book at TECHM8 in Brisbane, Logan, North Lakes, Brassall or Booval.",
   },
   "all-in-one": {
     title: "All-in-One Computer Repairs Brisbane | TECHM8",
-    description: "All-in-one computer screen, startup, storage and cooling fault assessments. Find TECHM8 stores in Brisbane, Logan, North Lakes and Brassall.",
+    description: "All-in-one computer screen, startup, storage and cooling fault assessments. Find TECHM8 stores in Brisbane, Logan, North Lakes, Brassall and Booval.",
   },
   "small-pc": {
     title: "Mini PC & Small Form Factor Computer Repairs | TECHM8",
-    description: "Mini PC and small form factor computer power, cooling, storage and RAM assessments at TECHM8 in Brisbane, Logan, North Lakes and Brassall.",
+    description: "Mini PC and small form factor computer power, cooling, storage and RAM assessments at TECHM8 in Brisbane, Logan, North Lakes, Brassall and Booval.",
   },
 };
 
@@ -946,7 +946,7 @@ function renderGenericRepairPage(data, file, assignment) {
   const title = data.metaTitle || computerMetadata?.title || `${data.title} Brisbane & Queensland | TECHM8`;
   const description = truncate(
     data.metaDescription || computerMetadata?.description ||
-      `TECHM8 provides ${String(data.title || "device repair").toLowerCase()} assessment at Park Ridge, Fairfield, Toowong, North Lakes and Brassall stores in Queensland.`,
+      `TECHM8 provides ${String(data.title || "device repair").toLowerCase()} assessment at Park Ridge, Fairfield, Toowong, North Lakes, Brassall and Booval stores in Queensland.`,
     160,
   );
   const directAnswer = genericRepairDirectAnswer(data);
@@ -1011,9 +1011,9 @@ function renderGenericRepairPage(data, file, assignment) {
     <section class="section"><div class="container"><div class="section-heading"><p class="eyebrow">Common faults</p><h2>${escapeHtml(data.issueHeading || `Common ${data.title} requests`)}</h2></div><div class="repair-content-grid">${issues}</div></div></section>
     ${modelGroupsSection}
     ${extras ? `<section class="section section--muted"><div class="container"><div class="section-heading"><p class="eyebrow">What to expect</p><h2>${escapeHtml(data.extraHeading || "Repair assessment information")}</h2></div><div class="repair-content-grid">${extras}</div></div></section>` : ""}
-    <section class="section"><div class="container"><div class="section-heading"><p class="eyebrow">Local service locations</p><h2>Choose a TECHM8 store in South East Queensland</h2><p>Repair capability and parts availability vary by device model. Contact or book with the nearest store before travelling.</p></div><div class="repair-content-grid"><article class="info-card"><h3>Brisbane</h3><p><a href="/stores/fairfield.html">Fairfield</a> and <a href="/stores/toowong.html">Toowong</a></p></article><article class="info-card"><h3>Logan</h3><p><a href="/stores/park-ridge.html">Park Ridge</a></p></article><article class="info-card"><h3>Moreton Bay</h3><p><a href="/stores/north-lakes.html">North Lakes</a></p></article><article class="info-card"><h3>Ipswich</h3><p><a href="/stores/brassall.html">Brassall</a></p></article></div></div></section>
+    <section class="section"><div class="container"><div class="section-heading"><p class="eyebrow">Local service locations</p><h2>Choose a TECHM8 store in South East Queensland</h2><p>Repair capability and parts availability vary by device model. Contact or book with the nearest store before travelling.</p></div><div class="repair-content-grid"><article class="info-card"><h3>Brisbane</h3><p><a href="/stores/fairfield.html">Fairfield</a> and <a href="/stores/toowong.html">Toowong</a></p></article><article class="info-card"><h3>Logan</h3><p><a href="/stores/park-ridge.html">Park Ridge</a></p></article><article class="info-card"><h3>Moreton Bay</h3><p><a href="/stores/north-lakes.html">North Lakes</a></p></article><article class="info-card"><h3>Ipswich</h3><p><a href="/stores/brassall.html">Brassall</a> and <a href="/stores/booval.html">Booval</a></p></article></div></div></section>
     <section class="section section--muted"><div class="container"><div class="section-heading"><p class="eyebrow">Repair process</p><h2>Assessment before approved work begins</h2></div><div class="repair-content-grid"><article class="info-card"><h3>1. Identify the device</h3><p>Provide the brand, model and fault symptoms when booking.</p></article><article class="info-card"><h3>2. Confirm the repair path</h3><p>The store checks likely parts, availability, timing and price.</p></article><article class="info-card"><h3>3. Approve the work</h3><p>Repairs begin after the proposed scope and price are accepted.</p></article></div></div></section>
-    <section class="section"><div class="container"><div class="booking-card"><p class="eyebrow">Provider details</p><h2>Who provides this repair service?</h2><p>TECHM8 is the trading name of YQM PTY LTD (ABN 12 645 861 463), an Australian device repair and technology retailer with stores in Park Ridge, Fairfield, Toowong, North Lakes and Brassall.</p><p><a href="/stores.html">View store addresses, opening hours and contact details</a>.</p></div></div></section>
+    <section class="section"><div class="container"><div class="booking-card"><p class="eyebrow">Provider details</p><h2>Who provides this repair service?</h2><p>TECHM8 is the trading name of YQM PTY LTD (ABN 12 645 861 463), an Australian device repair and technology retailer with stores in Park Ridge, Fairfield, Toowong, North Lakes, Brassall and Booval.</p><p><a href="/stores.html">View store addresses, opening hours and contact details</a>.</p></div></div></section>
   </main>
   <footer class="site-footer"><div class="container footer footer--bottom"><p>&copy; 2026 TECHM8. All rights reserved.</p><a href="/store-policy.html">Repair Terms &amp; Conditions</a></div></footer>
   <script type="module" src="/script.min.js"></script>
@@ -1396,6 +1396,12 @@ const LLMS_STORES = [
     phone: "+61 403 999 366",
     region: "Ipswich",
   },
+  {
+    name: "Booval",
+    path: "/stores/booval.html",
+    address: "K1/139 Brisbane Rd, Booval QLD 4304",
+    region: "Ipswich",
+  },
 ];
 
 // llms.txt gives answer engines a single, unambiguous summary of who TECHM8 is,
@@ -1429,7 +1435,7 @@ async function writeLlmsTxt(indexableProducts = []) {
 
   const storeLines = LLMS_STORES.map(
     (store) =>
-      `- [TECHM8 ${store.name}](${SITE_URL}${store.path}): ${store.address}. Phone ${store.phone}. Serves the ${store.region} area.`,
+      `- [TECHM8 ${store.name}](${SITE_URL}${store.path}): ${store.address}.${store.phone ? ` Phone ${store.phone}.` : ""} Serves the ${store.region} area.`,
   ).join("\n");
 
   // Monitors are the one pickup-only range, so each gets a line answer engines can cite.
@@ -1444,7 +1450,7 @@ async function writeLlmsTxt(indexableProducts = []) {
 
   const content = `# TECHM8 (OZ Tech M8)
 
-> TECHM8 is an Australian device repair and technology accessories business trading as OZ Tech M8, operated by YQM PTY LTD (ABN 12 645 861 463). It runs five walk-in stores in South East Queensland and an online store that ships Australia-wide with click & collect at any store. TECHM8 repairs phones, tablets, computers and game consoles, and sells chargers, cables, power banks, adapters and device accessories. All prices are in Australian dollars (AUD) and include GST.
+> TECHM8 is an Australian device repair and technology accessories business trading as OZ Tech M8, operated by YQM PTY LTD (ABN 12 645 861 463). It runs six walk-in stores in South East Queensland and an online store that ships Australia-wide with click & collect at any store. TECHM8 repairs phones, tablets, computers and game consoles, and sells chargers, cables, power banks, adapters and device accessories. All prices are in Australian dollars (AUD) and include GST.
 
 ## Key facts
 
@@ -1463,16 +1469,16 @@ async function writeLlmsTxt(indexableProducts = []) {
 - [Online store](${SITE_URL}/shop.html): Full accessory and parts catalogue with search, filters and prices.
 - [Repairs overview](${SITE_URL}/repairs.html): Repair categories for phones, tablets, computers and consoles.
 - [Book a repair](${SITE_URL}/book-repair.html): Repair request form covering device, fault, store and preferred time.
-- [Store locator](${SITE_URL}/stores.html): Addresses, phone numbers and opening hours for all five stores.
+- [Store locator](${SITE_URL}/stores.html): Addresses, phone numbers and opening hours for all six stores.
 - [Store policy](${SITE_URL}/store-policy.html): Shipping, returns, warranty, payment and privacy terms.
-- [Careers](${SITE_URL}/careers.html): Standing application form for retail sales and repair technician roles at all five stores. Applications are accepted with or without an open role; this is not a current vacancy listing.
+- [Careers](${SITE_URL}/careers.html): Standing application form for retail sales and repair technician roles at all six stores. Applications are accepted with or without an open role; this is not a current vacancy listing.
 
 ## Practical technology guides
 
 - [Used phones and devices](${SITE_URL}/used-devices.html): Browse tested second-hand devices by store. Check the listing and contact the store for current availability.
 - [PS5 DualSense controller tester](${SITE_URL}/dualsense-tester.html): Browser-based input checks for DualSense, DualSense Edge and DualShock 4 with a compatible browser.
 
-- [Why choose TECHM8 for device repair](${SITE_URL}/blog/why-choose-techm8-for-device-repair.html): How TECHM8 selects compatible replacement parts, explains repair options and supports customers at five South East Queensland stores.
+- [Why choose TECHM8 for device repair](${SITE_URL}/blog/why-choose-techm8-for-device-repair.html): How TECHM8 selects compatible replacement parts, explains repair options and supports customers at six South East Queensland stores.
 - [LCD vs OLED phone screens](${SITE_URL}/blog/lcd-vs-oled-phone-screens.html): Illustrated comparison of LCD backlights and self-emissive OLED pixels, black levels, brightness, battery use, burn-in and model-specific screen replacement questions. Technology explainer, not a measured panel comparison or a promise of replacement-part availability.
 - [Phone battery drain](${SITE_URL}/blog/why-phone-battery-drains-fast.html): Common battery-drain causes and checks before a repair enquiry.
 - [App Store sign out](${SITE_URL}/blog/how-to-sign-out-app-store-ios-26.html): Updated iOS 26 and iOS 27 guide to signing out of Media & Purchases separately from iCloud, with iOS 26 screenshots and account restriction checks.
@@ -1665,8 +1671,8 @@ function categoryDescription(category) {
   if (brands.length) parts.push(`Brands include ${brands.join(", ")}.`);
   parts.push(
     isPickupOnlyCategory(category)
-      ? "Store pickup only (no delivery) at Park Ridge, Fairfield, Toowong, North Lakes and Brassall."
-      : "Australia-wide delivery or free click and collect at our Park Ridge, Fairfield, Toowong, North Lakes and Brassall stores.",
+      ? "Store pickup only (no delivery) at Park Ridge, Fairfield, Toowong, North Lakes, Brassall and Booval."
+      : "Australia-wide delivery or free click and collect at our Park Ridge, Fairfield, Toowong, North Lakes, Brassall and Booval stores.",
   );
 
   return truncate(parts.join(" "), 300);
@@ -1740,7 +1746,7 @@ ${indexable ? `  <script type="application/ld+json">${categoryJsonLd(category)}<
       <div class="section-heading"><p class="eyebrow">Buying from TECHM8</p><h2>${isPickupOnlyCategory(category) ? "Store pickup and returns" : "Delivery, pickup and returns"}</h2></div>
       <div class="storefront-rich-content">
         <p>All prices are in Australian dollars and include GST. ${isPickupOnlyCategory(category) ? "These products are store pickup only, so delivery is not available. Please wait for our ready-to-collect notification before visiting the store." : "Australia Post standard delivery is AU$15.00 and free on orders over AU$399.00. Express delivery is AU$18.00 and free over AU$599.00."}</p>
-        <p>Click &amp; collect is free at <a href="/stores/park-ridge.html">Park Ridge</a>, <a href="/stores/fairfield.html">Fairfield</a>, <a href="/stores/toowong.html">Toowong</a>, <a href="/stores/north-lakes.html">North Lakes</a> and <a href="/stores/brassall.html">Brassall</a>.</p>
+        <p>Click &amp; collect is free at <a href="/stores/park-ridge.html">Park Ridge</a>, <a href="/stores/fairfield.html">Fairfield</a>, <a href="/stores/toowong.html">Toowong</a>, <a href="/stores/north-lakes.html">North Lakes</a>, <a href="/stores/brassall.html">Brassall</a> and <a href="/stores/booval.html">Booval</a>.</p>
         <p><a href="/store-policy.html">Read the shipping, returns and warranty policy</a>.</p>
       </div>
     </div></section>
@@ -1773,7 +1779,7 @@ async function injectShopCategoryLinks(categories) {
     <section class="section section--muted" aria-labelledby="shop-category-index">
       <div class="container">
         <div class="section-heading"><p class="eyebrow">Online store</p><h1 id="shop-category-index">Shop by category</h1></div>
-        <p>Shop chargers, cables, power banks, monitors and technology accessories from TECHM8. Choose free Click &amp; Collect at our five South East Queensland stores, or Australia-wide delivery on eligible products. Monitors are store pickup only. Check each product page for current price, availability and compatibility.</p>
+        <p>Shop chargers, cables, power banks, monitors and technology accessories from TECHM8. Choose free Click &amp; Collect at our six South East Queensland stores, or Australia-wide delivery on eligible products. Monitors are store pickup only. Check each product page for current price, availability and compatibility.</p>
         <p><a href="/used-devices.html">Browse second-hand phones and devices</a> · <a href="/stores.html">Find a pickup store</a> · <a href="/store-policy.html">Read delivery, returns and warranty information</a></p>
         <ul class="storefront-category-index">${links}</ul>
       </div>

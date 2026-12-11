@@ -17,6 +17,7 @@ if (pageData) {
             <a class="store-switcher__link" href="${prefix}stores/toowong.html">Toowong</a>
             <a class="store-switcher__link" href="${prefix}stores/north-lakes.html">North Lakes</a>
             <a class="store-switcher__link" href="${prefix}stores/brassall.html">Brassall</a>
+            <a class="store-switcher__link" href="${prefix}stores/booval.html">Booval</a>
           </div>
         </div>
       </div>

@@ -8,7 +8,7 @@ const corsHeaders = {
 }
 
 const allowedCategories = new Set(['phone', 'computer', 'tablet', 'gaming_console'])
-const allowedStores = new Set(['park-ridge', 'fairfield', 'north-lakes', 'toowong', 'brassall'])
+const allowedStores = new Set(['park-ridge', 'fairfield', 'north-lakes', 'toowong', 'brassall', 'booval'])
 const allowedContactMethods = new Set(['phone', 'email', 'sms'])
 const centralRepairNotificationEmail = 'techm8contact@gmail.com'
 
@@ -18,6 +18,7 @@ const storeNotificationEmails: Record<string, string> = {
   toowong: 'techm8.toowong@gmail.com',
   'north-lakes': 'techm8.northlakes@gmail.com',
   brassall: 'techm8.brassall@gmail.com',
+  booval: 'techm8.booval@gmail.com',
 }
 
 type StoreRow = {

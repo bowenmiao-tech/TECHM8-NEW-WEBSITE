@@ -635,6 +635,7 @@ function initStoresLocator() {
     "toowong",
     "north-lakes",
     "brassall",
+    "booval",
   ];
   const cards = Array.from(root.querySelectorAll("[data-store-card]"));
   const searchInput = root.querySelector("[data-store-search]");
@@ -1497,6 +1498,7 @@ const STORE_NAME_MAP = {
   toowong: "Toowong",
   "north-lakes": "North Lakes",
   brassall: "Brassall",
+  booval: "Booval",
   "warehouse-dispatch": "Warehouse Dispatch",
 };
 
@@ -1570,6 +1572,26 @@ const STORE_CHECKOUT_DETAILS = {
     mapUrl: "https://maps.app.goo.gl/ViJetRb1zEiMhGyZ7",
     pageUrl: "stores/brassall.html",
     coordinates: { latitude: -27.5969, longitude: 152.7471 },
+  },
+  booval: {
+    title: "Booval",
+    mode: "Click & Collect",
+    summary: "Collect from Booval once the team confirms your order is ready.",
+    address: "K1/139 Brisbane Rd, Booval QLD 4304",
+    phone: "",
+    hours: "Mon–Wed, Fri 9:00 AM – 5:00 PM, Thu 9:00 AM – 6:00 PM, Sat 9:00 AM – 4:00 PM, Sun 10:00 AM – 4:00 PM",
+    openingHours: [
+      ["10:00", "16:00"],
+      ["09:00", "17:00"],
+      ["09:00", "17:00"],
+      ["09:00", "17:00"],
+      ["09:00", "18:00"],
+      ["09:00", "17:00"],
+      ["09:00", "16:00"],
+    ],
+    mapUrl: "https://maps.app.goo.gl/Sdg39uQrZoYzoKGp9",
+    pageUrl: "stores/booval.html",
+    coordinates: { latitude: -27.614567, longitude: 152.7897127 },
   },
   "warehouse-dispatch": {
     title: "Warehouse Dispatch",
@@ -9809,6 +9831,7 @@ function initBookingStoreFinder() {
     "toowong",
     "north-lakes",
     "brassall",
+    "booval",
   ];
   const defaultOrigin = { latitude: -27.485, longitude: 153.02 };
   let currentOrigin = null;
@@ -9830,6 +9853,7 @@ function initBookingStoreFinder() {
     { terms: ["mango hill"], latitude: -27.2434, longitude: 153.0255 },
     { terms: ["deception bay", "4508"], latitude: -27.1937, longitude: 153.0266 },
     { terms: ["brassall", "4305"], latitude: -27.5969, longitude: 152.7471 },
+    { terms: ["booval", "4304"], latitude: -27.614567, longitude: 152.7897127 },
     { terms: ["ipswich", "4305"], latitude: -27.6146, longitude: 152.7609 },
     { terms: ["redbank plains", "4301"], latitude: -27.6461, longitude: 152.8595 },
     { terms: ["logan", "4114"], latitude: -27.6392, longitude: 153.1094 },
@@ -11829,6 +11853,7 @@ const CAREERS_STORE_SLUGS = new Set([
   "toowong",
   "north-lakes",
   "brassall",
+  "booval",
 ]);
 
 function formatCareersFileSize(bytes) {
