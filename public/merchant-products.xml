@@ -5,6 +5,59 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
+      <g:id>TM8-MAC-M2-85W</g:id>
+      <title>85W MagSafe 2 Power Adapter for MacBook Pro with Retina Display</title>
+      <description>Buy a replacement 85W MagSafe 2 power adapter for Retina MacBook Pro from TECHM8.</description>
+      <link>https://www.techm8australia.com/products/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa-00.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa-01.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>50.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Apple Compatible</g:brand>
+
+    </item>
+    <item>
+      <g:id>425222609228</g:id>
+      <title>30W Type c &amp; Usb Wall Charger</title>
+      <description>Type c &amp; Usb Wall Charger available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/45w-dual-type-c-fast-wall-charger/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596281566-9423c68b.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596276865-f281f7d0.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596278429-b0cb353e.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596280017-8e7a5146.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>35.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>OZTECHM8</g:brand>
+
+    </item>
+    <item>
+      <g:id>7732445-2</g:id>
+      <title>Remax 2.4A Universal Travel Adaptor RP-U23</title>
+      <description>Remax 2.4A Universal Travel Adaptor RP-U23 available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/remax-2-4a-universal-travel-adaptor-rp-u23/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-2-4a-universal-travel-adaptor-rp-u23/1778942280621-3d099262.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-2-4a-universal-travel-adaptor-rp-u23/1778942281982-c580ea58.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>59.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>REMAX</g:brand>
+
+    </item>
+    <item>
+      <g:id>TM8-CAR-6580</g:id>
+      <title>Car Phone Holder 5</title>
+      <description>Car Phone Holder. Universal smartphones.</description>
+      <link>https://www.techm8australia.com/products/tm8-car-6580/</link>
+      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/165069216242456291.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>35.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Generic</g:brand>
+      <g:gtin>2988000065800</g:gtin>
+    </item>
+    <item>
       <g:id>108231386</g:id>
       <title>155W GaN USB C wall Charger Quick 6 Ports Type C PD Fast Charging</title>
       <description>155W GaN USB C wall Charger Quick 6 Ports Type C PD Fast Charging available for online order and warehouse dispatch.</description>
@@ -164,21 +217,6 @@
 
     </item>
     <item>
-      <g:id>425222609228</g:id>
-      <title>30W Type c &amp; Usb Wall Charger</title>
-      <description>Type c &amp; Usb Wall Charger available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/45w-dual-type-c-fast-wall-charger/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596281566-9423c68b.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596276865-f281f7d0.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596278429-b0cb353e.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596280017-8e7a5146.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>35.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>OZTECHM8</g:brand>
-
-    </item>
-    <item>
       <g:id>TM8-CAR-10834</g:id>
       <title>Remax RM-C36 Rotatable Car Phone Holder</title>
       <description>Car Phone Holder. Universal smartphones.</description>
@@ -293,19 +331,6 @@
       <g:price>39.00 AUD</g:price>
       <g:condition>new</g:condition>
       <g:brand>KWD</g:brand>
-
-    </item>
-    <item>
-      <g:id>7732445-2</g:id>
-      <title>Remax 2.4A Universal Travel Adaptor RP-U23</title>
-      <description>Remax 2.4A Universal Travel Adaptor RP-U23 available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/remax-2-4a-universal-travel-adaptor-rp-u23/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-2-4a-universal-travel-adaptor-rp-u23/1778942280621-3d099262.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-2-4a-universal-travel-adaptor-rp-u23/1778942281982-c580ea58.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>59.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>REMAX</g:brand>
 
     </item>
     <item>
@@ -780,19 +805,6 @@
 
     </item>
     <item>
-      <g:id>TM8-MAC-M2-85W</g:id>
-      <title>85W MagSafe 2 Power Adapter for MacBook Pro with Retina Display</title>
-      <description>Buy a replacement 85W MagSafe 2 power adapter for Retina MacBook Pro from TECHM8.</description>
-      <link>https://www.techm8australia.com/products/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa-00.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa/85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa-01.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>50.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Apple Compatible</g:brand>
-
-    </item>
-    <item>
       <g:id>TM8-CCH-7151</g:id>
       <title>45W Dual USB-C Car Charger - Black</title>
       <description>45W Dual USB-C Car Charger. For standard 12V/24V vehicle power sockets.</description>
@@ -1055,18 +1067,6 @@
       <g:condition>new</g:condition>
       <g:brand>Generic</g:brand>
       <g:gtin>2988000069891</g:gtin>
-    </item>
-    <item>
-      <g:id>TM8-CAR-6580</g:id>
-      <title>Car Phone Holder 5</title>
-      <description>Car Phone Holder. Universal smartphones.</description>
-      <link>https://www.techm8australia.com/products/tm8-car-6580/</link>
-      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/165069216242456291.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>35.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Generic</g:brand>
-      <g:gtin>2988000065800</g:gtin>
     </item>
     <item>
       <g:id>TM8-wekome-wk-wd-03-mini-karaoke-speaker-w</g:id>

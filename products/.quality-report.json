@@ -1,9 +1,49 @@
 {
-  "catalog_updated_at": "2026-12-12T06:09:57.534715+00:00",
+  "catalog_updated_at": "2026-12-13T03:30:56.78671+00:00",
   "total_products": 189,
   "indexable_products": 133,
   "limited_products": 56,
   "products": [
+    {
+      "id": 18,
+      "slug": "85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa",
+      "name": "85W MagSafe 2 Power Adapter for MacBook Pro with Retina Display",
+      "indexable": true,
+      "score": 100,
+      "blockers": [],
+      "warnings": []
+    },
+    {
+      "id": 71,
+      "slug": "45w-dual-type-c-fast-wall-charger",
+      "name": "30W Type c & Usb Wall Charger",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
+    {
+      "id": 89,
+      "slug": "remax-2-4a-universal-travel-adaptor-rp-u23",
+      "name": "Remax 2.4A Universal Travel Adaptor RP-U23",
+      "indexable": true,
+      "score": 100,
+      "blockers": [],
+      "warnings": []
+    },
+    {
+      "id": 1588,
+      "slug": "tm8-car-6580",
+      "name": "Car Phone Holder 5",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
     {
       "id": 70,
       "slug": "155w-gan-usb-c-wall-charger-quick-6-ports-type-c-pd-fast-charging",
@@ -191,17 +231,6 @@
       "warnings": []
     },
     {
-      "id": 71,
-      "slug": "45w-dual-type-c-fast-wall-charger",
-      "name": "30W Type c & Usb Wall Charger",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
-    },
-    {
       "id": 1569,
       "slug": "tm8-car-10834",
       "name": "Remax RM-C36 Rotatable Car Phone Holder",
@@ -346,15 +375,6 @@
       "warnings": [
         "description-under-90-characters"
       ]
-    },
-    {
-      "id": 89,
-      "slug": "remax-2-4a-universal-travel-adaptor-rp-u23",
-      "name": "Remax 2.4A Universal Travel Adaptor RP-U23",
-      "indexable": true,
-      "score": 100,
-      "blockers": [],
-      "warnings": []
     },
     {
       "id": 1585,
@@ -860,15 +880,6 @@
       "warnings": [
         "description-under-90-characters"
       ]
-    },
-    {
-      "id": 18,
-      "slug": "85w-magsafe-2-power-adapter-for-macbook-pro-with-retina-display-six-months-wa",
-      "name": "85W MagSafe 2 Power Adapter for MacBook Pro with Retina Display",
-      "indexable": true,
-      "score": 100,
-      "blockers": [],
-      "warnings": []
     },
     {
       "id": 2067,
@@ -1541,17 +1552,6 @@
       "id": 1581,
       "slug": "tm8-car-6989",
       "name": "Car Phone Holder 2",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
-    },
-    {
-      "id": 1588,
-      "slug": "tm8-car-6580",
-      "name": "Car Phone Holder 5",
       "indexable": true,
       "score": 92,
       "blockers": [],
