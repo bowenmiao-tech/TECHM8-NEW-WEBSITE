@@ -1,9 +1,40 @@
 {
-  "catalog_updated_at": "2026-12-16T06:02:29.06291+00:00",
+  "catalog_updated_at": "2026-12-17T03:30:45.31203+00:00",
   "total_products": 189,
   "indexable_products": 133,
   "limited_products": 56,
   "products": [
+    {
+      "id": 2045,
+      "slug": "wekome-yb06-wired-earphone-usb-c-in-ear",
+      "name": "WEKOME YB06 Wired Earphone USB-C in EAR",
+      "indexable": false,
+      "score": 65,
+      "blockers": [
+        "description-under-40-characters"
+      ],
+      "warnings": []
+    },
+    {
+      "id": 84,
+      "slug": "remax-pd-bt230-bt260-wireless-earbuds",
+      "name": "Remax PD BT230/BT260 Wireless Earbuds",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
+    {
+      "id": 4485,
+      "slug": "remax-cw10-22-5w-3-in-1-magnetic-wireless-charger",
+      "name": "REMAX CW10 22.5W 3-in-1 Foldable Magnetic Wireless Charger with Night Light",
+      "indexable": true,
+      "score": 100,
+      "blockers": [],
+      "warnings": []
+    },
     {
       "id": 2145,
       "slug": "repairdesk-misc-10888-magsafe-stand-wallet-black",
@@ -346,17 +377,6 @@
       "warnings": []
     },
     {
-      "id": 2045,
-      "slug": "wekome-yb06-wired-earphone-usb-c-in-ear",
-      "name": "WEKOME YB06 Wired Earphone USB-C in EAR",
-      "indexable": false,
-      "score": 65,
-      "blockers": [
-        "description-under-40-characters"
-      ],
-      "warnings": []
-    },
-    {
       "id": 2146,
       "slug": "repairdesk-misc-10857-magsafe-silicone-phone-grip-purple",
       "name": "MagSafe Silicone Phone Grip - Purple",
@@ -653,15 +673,6 @@
       "warnings": []
     },
     {
-      "id": 4485,
-      "slug": "remax-cw10-22-5w-3-in-1-magnetic-wireless-charger",
-      "name": "REMAX CW10 22.5W 3-in-1 Foldable Magnetic Wireless Charger with Night Light",
-      "indexable": true,
-      "score": 100,
-      "blockers": [],
-      "warnings": []
-    },
-    {
       "id": 85,
       "slug": "remax-pd-bt533n-pro-wireless-earbuds",
       "name": "Remax PD-BT533N PRO Wireless Earbuds",
@@ -693,17 +704,6 @@
         "description-under-40-characters"
       ],
       "warnings": []
-    },
-    {
-      "id": 84,
-      "slug": "remax-pd-bt230-bt260-wireless-earbuds",
-      "name": "Remax PD BT230/BT260 Wireless Earbuds",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
     },
     {
       "id": 2066,

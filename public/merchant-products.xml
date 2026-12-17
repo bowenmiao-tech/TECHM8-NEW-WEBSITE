@@ -5,6 +5,32 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
+      <g:id>6971278727808</g:id>
+      <title>Remax PD BT230/BT260 Wireless Earbuds</title>
+      <description>Remax PD BT230/BT260 Wireless Earbuds available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/remax-pd-bt230-bt260-wireless-earbuds/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-pd-bt230-bt260-wireless-earbuds/1779116824800-985becc2.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-pd-bt230-bt260-wireless-earbuds/1779116830714-39deb4dd.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-pd-bt230-bt260-wireless-earbuds/1779116836166-8eb3a591.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>89.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>REMAX</g:brand>
+
+    </item>
+    <item>
+      <g:id>TM8-REMAX-CW10-225W-3IN1</g:id>
+      <title>REMAX CW10 22.5W 3-in-1 Foldable Magnetic Wireless Charger with Night Light</title>
+      <description>Foldable REMAX CW10 3-in-1 magnetic charger with night light, 15W phone charging, 5W earbud charging and 2.5W watch charging.</description>
+      <link>https://www.techm8australia.com/products/remax-cw10-22-5w-3-in-1-magnetic-wireless-charger/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/20261104/remax-cw10.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>99.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>REMAX</g:brand>
+
+    </item>
+    <item>
       <g:id>8822381</g:id>
       <title>1M Ultra Tough USB-C to Lightning Cable</title>
       <description>1M Ultra Tough Type c to Lightning Cable available for online order and warehouse dispatch.</description>
@@ -568,18 +594,6 @@
       <g:gtin>69548512215677</g:gtin>
     </item>
     <item>
-      <g:id>TM8-REMAX-CW10-225W-3IN1</g:id>
-      <title>REMAX CW10 22.5W 3-in-1 Foldable Magnetic Wireless Charger with Night Light</title>
-      <description>Foldable REMAX CW10 3-in-1 magnetic charger with night light, 15W phone charging, 5W earbud charging and 2.5W watch charging.</description>
-      <link>https://www.techm8australia.com/products/remax-cw10-22-5w-3-in-1-magnetic-wireless-charger/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/20261104/remax-cw10.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>99.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>REMAX</g:brand>
-
-    </item>
-    <item>
       <g:id>6971278727807</g:id>
       <title>Remax PD-BT533N PRO Wireless Earbuds</title>
       <description>Remax PD-BT533N PRO Wireless Earbuds available for online order and warehouse dispatch.</description>
@@ -588,20 +602,6 @@
       <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-pd-bt533n-pro-wireless-earbuds/1779116756744-5df05403.webp</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>199.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>REMAX</g:brand>
-
-    </item>
-    <item>
-      <g:id>6971278727808</g:id>
-      <title>Remax PD BT230/BT260 Wireless Earbuds</title>
-      <description>Remax PD BT230/BT260 Wireless Earbuds available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/remax-pd-bt230-bt260-wireless-earbuds/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-pd-bt230-bt260-wireless-earbuds/1779116824800-985becc2.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-pd-bt230-bt260-wireless-earbuds/1779116830714-39deb4dd.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-pd-bt230-bt260-wireless-earbuds/1779116836166-8eb3a591.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>89.00 AUD</g:price>
       <g:condition>new</g:condition>
       <g:brand>REMAX</g:brand>
 
