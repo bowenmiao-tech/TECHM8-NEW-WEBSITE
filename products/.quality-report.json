@@ -1,9 +1,20 @@
 {
-  "catalog_updated_at": "2026-12-19T05:03:21.175232+00:00",
+  "catalog_updated_at": "2026-12-19T05:42:02.234775+00:00",
   "total_products": 189,
   "indexable_products": 133,
   "limited_products": 56,
   "products": [
+    {
+      "id": 69,
+      "slug": "this-is-the-name-of-your-product-your-product-name-can-include-letters-numbers-and-symbols",
+      "name": "55W 4 Port Wall Charger",
+      "indexable": false,
+      "score": 65,
+      "blockers": [
+        "template-placeholder-content"
+      ],
+      "warnings": []
+    },
     {
       "id": 28,
       "slug": "remax-rpp-23-10000mah-fast-charging-power-bank-white",
@@ -109,17 +120,6 @@
       "warnings": [
         "description-under-90-characters"
       ]
-    },
-    {
-      "id": 69,
-      "slug": "this-is-the-name-of-your-product-your-product-name-can-include-letters-numbers-and-symbols",
-      "name": "55W 4 Port Wall Charger",
-      "indexable": false,
-      "score": 65,
-      "blockers": [
-        "template-placeholder-content"
-      ],
-      "warnings": []
     },
     {
       "id": 4484,
