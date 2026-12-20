@@ -1,9 +1,42 @@
 {
-  "catalog_updated_at": "2026-12-20T02:08:30.905737+00:00",
+  "catalog_updated_at": "2026-12-20T05:31:15.32769+00:00",
   "total_products": 189,
   "indexable_products": 133,
   "limited_products": 56,
   "products": [
+    {
+      "id": 42,
+      "slug": "wekome-wp-101-10000mah-power-bank",
+      "name": "WEKOME WP-101 10000mAh Power Bank",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
+    {
+      "id": 62,
+      "slug": "wekome-wk-wd-03-mini-karaoke-speaker-b",
+      "name": "Wekome WK WD-03 Mini Karaoke Speaker B",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
+    {
+      "id": 2045,
+      "slug": "wekome-yb06-wired-earphone-usb-c-in-ear",
+      "name": "WEKOME YB06 Wired Earphone USB-C in EAR",
+      "indexable": false,
+      "score": 65,
+      "blockers": [
+        "description-under-40-characters"
+      ],
+      "warnings": []
+    },
     {
       "id": 93,
       "slug": "wekome-wdc-123a-u-type-c-kinkong-raycor-fast-charging-cable",
@@ -162,17 +195,6 @@
       ]
     },
     {
-      "id": 42,
-      "slug": "wekome-wp-101-10000mah-power-bank",
-      "name": "WEKOME WP-101 10000mAh Power Bank",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
-    },
-    {
       "id": 73,
       "slug": "3-usb-wall-charger",
       "name": "3 USB WALL CHARGER",
@@ -204,17 +226,6 @@
       "warnings": [
         "description-under-90-characters"
       ]
-    },
-    {
-      "id": 2045,
-      "slug": "wekome-yb06-wired-earphone-usb-c-in-ear",
-      "name": "WEKOME YB06 Wired Earphone USB-C in EAR",
-      "indexable": false,
-      "score": 65,
-      "blockers": [
-        "description-under-40-characters"
-      ],
-      "warnings": []
     },
     {
       "id": 84,
@@ -643,17 +654,6 @@
       "id": 1584,
       "slug": "tm8-car-6659",
       "name": "Metal Motorcycle Phone Holder",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
-    },
-    {
-      "id": 62,
-      "slug": "wekome-wk-wd-03-mini-karaoke-speaker-b",
-      "name": "Wekome WK WD-03 Mini Karaoke Speaker B",
       "indexable": true,
       "score": 92,
       "blockers": [],
