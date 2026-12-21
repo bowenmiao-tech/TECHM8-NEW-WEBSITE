@@ -5,6 +5,46 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
+      <g:id>TM8-WEKOME-WP70-PINK</g:id>
+      <title>WP-70 10000mAh 3-in-1 Magnetic Wireless Fast Charging Power Bank - Pink</title>
+      <description>WP-70 10000mAh 3-in-1 Magnetic Wireless Fast Charging Power Bank available for online and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/wp-70-10000mah-3-in-1-magnetic-wireless-fast-charging-power-bank-pink/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/20261104/wekome-wp70-pink.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>79.95 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>WEKOME</g:brand>
+
+    </item>
+    <item>
+      <g:id>6941027656068</g:id>
+      <title>WEKOME WDC-125 Kinkong Raycor Series Braided Fast Charging Cable 35W(C-L)</title>
+      <description>WEKOME WDC-125 Kinkong Raycor Series Braided Fast Charging Cable 35W(C-L) available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/wekome-wdc-125-kinkong-raycor-series-braided-fast-charging-cable-35w-c-l/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wdc-125-kinkong-raycor-series-braided-fast-charging-cable-35w-c-l/1791980656658-c35bf77a.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wdc-125-kinkong-raycor-series-braided-fast-charging-cable-35w-c-l/1791980657966-4681f653.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>35.95 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>WEKOME</g:brand>
+
+    </item>
+    <item>
+      <g:id>425222609228</g:id>
+      <title>30W Type c &amp; Usb Wall Charger</title>
+      <description>Type c &amp; Usb Wall Charger available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/45w-dual-type-c-fast-wall-charger/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596281566-9423c68b.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596276865-f281f7d0.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596278429-b0cb353e.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596280017-8e7a5146.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>35.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>OZTECHM8</g:brand>
+
+    </item>
+    <item>
       <g:id>694102765273</g:id>
       <title>WEKOME WP-101 10000mAh Power Bank</title>
       <description>WEKOME WP-101 10000mAh Power Bank available for online and warehouse dispatch.</description>
@@ -149,21 +189,6 @@
       <g:gtin>2988000060348</g:gtin>
     </item>
     <item>
-      <g:id>425222609228</g:id>
-      <title>30W Type c &amp; Usb Wall Charger</title>
-      <description>Type c &amp; Usb Wall Charger available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/45w-dual-type-c-fast-wall-charger/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596281566-9423c68b.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596276865-f281f7d0.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596278429-b0cb353e.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596280017-8e7a5146.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>35.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>OZTECHM8</g:brand>
-
-    </item>
-    <item>
       <g:id>7160003188</g:id>
       <title>C28 FM Transmitter</title>
       <description>C28 FM Transmitter available for online order and warehouse dispatch.</description>
@@ -205,18 +230,6 @@
       <g:gtin>6941027640081</g:gtin>
     </item>
     <item>
-      <g:id>TM8-WEKOME-WP70-PINK</g:id>
-      <title>WP-70 10000mAh 3-in-1 Magnetic Wireless Fast Charging Power Bank - Pink</title>
-      <description>WP-70 10000mAh 3-in-1 Magnetic Wireless Fast Charging Power Bank available for online and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/wp-70-10000mah-3-in-1-magnetic-wireless-fast-charging-power-bank-pink/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/20261104/wekome-wp70-pink.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>79.95 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>WEKOME</g:brand>
-
-    </item>
-    <item>
       <g:id>6971278727808</g:id>
       <title>Remax PD BT230/BT260 Wireless Earbuds</title>
       <description>Remax PD BT230/BT260 Wireless Earbuds available for online order and warehouse dispatch.</description>
@@ -240,19 +253,6 @@
       <g:price>99.00 AUD</g:price>
       <g:condition>new</g:condition>
       <g:brand>REMAX</g:brand>
-
-    </item>
-    <item>
-      <g:id>6941027656068</g:id>
-      <title>WEKOME WDC-125 Kinkong Raycor Series Braided Fast Charging Cable 35W(C-L)</title>
-      <description>WEKOME WDC-125 Kinkong Raycor Series Braided Fast Charging Cable 35W(C-L) available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/wekome-wdc-125-kinkong-raycor-series-braided-fast-charging-cable-35w-c-l/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wdc-125-kinkong-raycor-series-braided-fast-charging-cable-35w-c-l/1791980656658-c35bf77a.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wdc-125-kinkong-raycor-series-braided-fast-charging-cable-35w-c-l/1791980657966-4681f653.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>35.95 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>WEKOME</g:brand>
 
     </item>
     <item>
