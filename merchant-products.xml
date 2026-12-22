@@ -5,6 +5,47 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
+      <g:id>110511610</g:id>
+      <title>WP-112 5000mAh 3-in-1 Magnetic Wireless Fast Charging Power Bank</title>
+      <description>WP-112 5000mAh 3-in-1 Magnetic Wireless Fast Charging Power Bank available for online and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/01.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/02.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/03.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/04.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/05.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>69.95 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>WEKOME</g:brand>
+      <g:gtin>6941027655030</g:gtin>
+    </item>
+    <item>
+      <g:id>TM8-CAR-6034</g:id>
+      <title>Replacement Metal Plate for Magnetic Phone Holders</title>
+      <description>Mount Accessory. Magnetic phone holders.</description>
+      <link>https://www.techm8australia.com/products/tm8-car-6034/</link>
+      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/163269828142455744.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>5.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Generic</g:brand>
+      <g:gtin>2988000060348</g:gtin>
+    </item>
+    <item>
+      <g:id>110541619</g:id>
+      <title>WEKOME WP-C53 Car Charger</title>
+      <description>WEKOME WP-C53 Car Charger available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/wekome-wp-c53-car-charger/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wp-c53-car-charger/1778507799887-34d4260f.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wp-c53-car-charger/1778507845468-c088501a.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>39.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>WEKOME</g:brand>
+      <g:gtin>6941027651551</g:gtin>
+    </item>
+    <item>
       <g:id>425222609228</g:id>
       <title>30W Type c &amp; Usb Wall Charger</title>
       <description>Type c &amp; Usb Wall Charger available for online order and warehouse dispatch.</description>
@@ -213,18 +254,6 @@
       <g:condition>new</g:condition>
       <g:brand>REMAX</g:brand>
       <g:gtin>6954851215684</g:gtin>
-    </item>
-    <item>
-      <g:id>TM8-CAR-6034</g:id>
-      <title>Replacement Metal Plate for Magnetic Phone Holders</title>
-      <description>Mount Accessory. Magnetic phone holders.</description>
-      <link>https://www.techm8australia.com/products/tm8-car-6034/</link>
-      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/163269828142455744.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>5.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Generic</g:brand>
-      <g:gtin>2988000060348</g:gtin>
     </item>
     <item>
       <g:id>7160003188</g:id>
@@ -530,19 +559,6 @@
       <g:gtin>2986000065752</g:gtin>
     </item>
     <item>
-      <g:id>110541619</g:id>
-      <title>WEKOME WP-C53 Car Charger</title>
-      <description>WEKOME WP-C53 Car Charger available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/wekome-wp-c53-car-charger/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wp-c53-car-charger/1778507799887-34d4260f.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wp-c53-car-charger/1778507845468-c088501a.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>WEKOME</g:brand>
-      <g:gtin>6941027651551</g:gtin>
-    </item>
-    <item>
       <g:id>110491608</g:id>
       <title>REMAX RPP-26 20000mAh Fast Charging Power Bank- Black</title>
       <description>REMAX RPP-26 20000mAh Fast Charging Power Bank- Black available for online and warehouse dispatch.</description>
@@ -569,22 +585,6 @@
       <g:condition>new</g:condition>
       <g:brand>Generic</g:brand>
       <g:gtin>2986000093229</g:gtin>
-    </item>
-    <item>
-      <g:id>110511610</g:id>
-      <title>WP-112 5000mAh 3-in-1 Magnetic Wireless Fast Charging Power Bank</title>
-      <description>WP-112 5000mAh 3-in-1 Magnetic Wireless Fast Charging Power Bank available for online and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/01.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/02.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/03.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/04.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/power-banks/wp-112-5000mah-3-in-1-magnetic-wireless-fast-charging-power-bank/05.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>69.95 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>WEKOME</g:brand>
-      <g:gtin>6941027655030</g:gtin>
     </item>
     <item>
       <g:id>110521611</g:id>
