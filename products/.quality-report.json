@@ -1,9 +1,49 @@
 {
-  "catalog_updated_at": "2026-12-23T04:04:07.437044+00:00",
+  "catalog_updated_at": "2026-12-23T06:42:46.897113+00:00",
   "total_products": 189,
   "indexable_products": 133,
   "limited_products": 56,
   "products": [
+    {
+      "id": 4426,
+      "slug": "wekome-wdc-125-kinkong-raycor-series-braided-fast-charging-cable-35w-c-l",
+      "name": "WEKOME WDC-125 Kinkong Raycor Series Braided Fast Charging Cable 35W(C-L)",
+      "indexable": true,
+      "score": 100,
+      "blockers": [],
+      "warnings": []
+    },
+    {
+      "id": 99,
+      "slug": "1m-ultra-tough-type-c-to-type-c-cable",
+      "name": "1M Ultra Tough USB-C to USB-C Cable",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
+    {
+      "id": 92,
+      "slug": "c28-fm-transmitter",
+      "name": "C28 FM Transmitter",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "60w-magsafe-2-power-adapter-macbook-pro-with-13-inch-retina-display-six-mont",
+      "name": "60W MagSafe 2 Power Adapter for MacBook Air and MacBook Pro",
+      "indexable": true,
+      "score": 100,
+      "blockers": [],
+      "warnings": []
+    },
     {
       "id": 4485,
       "slug": "remax-cw10-22-5w-3-in-1-magnetic-wireless-charger",
@@ -193,15 +233,6 @@
       ]
     },
     {
-      "id": 4426,
-      "slug": "wekome-wdc-125-kinkong-raycor-series-braided-fast-charging-cable-35w-c-l",
-      "name": "WEKOME WDC-125 Kinkong Raycor Series Braided Fast Charging Cable 35W(C-L)",
-      "indexable": true,
-      "score": 100,
-      "blockers": [],
-      "warnings": []
-    },
-    {
       "id": 2043,
       "slug": "repairdesk-accessory-10743-wekome-yb10-wired-earphone-lighting-in-ear",
       "name": "WEKOME YB10 Wired Earphone Lighting IN EAR",
@@ -284,17 +315,6 @@
       "warnings": []
     },
     {
-      "id": 99,
-      "slug": "1m-ultra-tough-type-c-to-type-c-cable",
-      "name": "1M Ultra Tough USB-C to USB-C Cable",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
-    },
-    {
       "id": 1583,
       "slug": "tm8-car-6660",
       "name": "Magnetic Dashboard and Air Vent Car Phone Holder",
@@ -315,17 +335,6 @@
         "description-under-40-characters"
       ],
       "warnings": []
-    },
-    {
-      "id": 92,
-      "slug": "c28-fm-transmitter",
-      "name": "C28 FM Transmitter",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
     },
     {
       "id": 77,
@@ -1541,15 +1550,6 @@
       "blockers": [
         "description-under-40-characters"
       ],
-      "warnings": []
-    },
-    {
-      "id": 19,
-      "slug": "60w-magsafe-2-power-adapter-macbook-pro-with-13-inch-retina-display-six-mont",
-      "name": "60W MagSafe 2 Power Adapter for MacBook Air and MacBook Pro",
-      "indexable": true,
-      "score": 100,
-      "blockers": [],
       "warnings": []
     },
     {
