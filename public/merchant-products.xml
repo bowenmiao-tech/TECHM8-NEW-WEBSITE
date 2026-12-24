@@ -5,6 +5,35 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
+      <g:id>697105026670</g:id>
+      <title>CA69/CA112 Apple Watch Magnetic Charger</title>
+      <description>CA69/CA112 Apple Watch Magnetic Charger available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/ca69-ca112-apple-watch-magnetic-charger/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/ca69-ca112-apple-watch-magnetic-charger/1778940038631-058a55f6.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/ca69-ca112-apple-watch-magnetic-charger/1778940058013-b8edf5c5.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>39.00 AUD</g:price>
+      <g:condition>new</g:condition>
+
+      <g:gtin>6971050266705</g:gtin>
+    </item>
+    <item>
+      <g:id>TM8-PS5-DS-WHITE</g:id>
+      <title>DualSense Wireless Controller - PlayStation 5 - White</title>
+      <description>Buy the PlayStation 5 DualSense Wireless Controller in White from TECHM8.</description>
+      <link>https://www.techm8australia.com/products/dualsense-wireless-controller-playstation-5-white/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-00.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-01.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-02.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-03.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-04.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>109.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Sony</g:brand>
+
+    </item>
+    <item>
       <g:id>TM8-CAR-6576</g:id>
       <title>Car Phone Holder 3</title>
       <description>Car Phone Holder. Universal smartphones.</description>
@@ -470,19 +499,6 @@
 
     </item>
     <item>
-      <g:id>697105026670</g:id>
-      <title>CA69/CA112 Apple Watch Magnetic Charger</title>
-      <description>CA69/CA112 Apple Watch Magnetic Charger available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/ca69-ca112-apple-watch-magnetic-charger/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/ca69-ca112-apple-watch-magnetic-charger/1778940038631-058a55f6.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/ca69-ca112-apple-watch-magnetic-charger/1778940058013-b8edf5c5.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39.00 AUD</g:price>
-      <g:condition>new</g:condition>
-
-      <g:gtin>6971050266705</g:gtin>
-    </item>
-    <item>
       <g:id>110501609</g:id>
       <title>REMAX RPP-26 20000mAh Fast Charging Power Bank- White</title>
       <description>REMAX RPP-26 20000mAh Fast Charging Power Bank- White available for online and warehouse dispatch.</description>
@@ -764,22 +780,6 @@
       <g:condition>new</g:condition>
       <g:brand>REMAX</g:brand>
       <g:gtin>6954851260271</g:gtin>
-    </item>
-    <item>
-      <g:id>TM8-PS5-DS-WHITE</g:id>
-      <title>DualSense Wireless Controller - PlayStation 5 - White</title>
-      <description>Buy the PlayStation 5 DualSense Wireless Controller in White from TECHM8.</description>
-      <link>https://www.techm8australia.com/products/dualsense-wireless-controller-playstation-5-white/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-00.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-01.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-02.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-03.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/dualsense-wireless-controller-playstation-5-white/dualsense-wireless-controller-playstation-5-white-04.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>109.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Sony</g:brand>
-
     </item>
     <item>
       <g:id>TM8-PS5-DS-GRAY-CAMO</g:id>
