@@ -5,15 +5,43 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
-      <g:id>TM8-REMAX-CW10-225W-3IN1</g:id>
-      <title>REMAX CW10 22.5W 3-in-1 Foldable Magnetic Wireless Charger with Night Light</title>
-      <description>Foldable REMAX CW10 3-in-1 magnetic charger with night light, 15W phone charging, 5W earbud charging and 2.5W watch charging.</description>
-      <link>https://www.techm8australia.com/products/remax-cw10-22-5w-3-in-1-magnetic-wireless-charger/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/20261104/remax-cw10.webp</g:image_link>
+      <g:id>59065</g:id>
+      <title>1M Ultra Tough Lightning Cable</title>
+      <description>1M ULTRA TOUGH MICRO-USB CABLE available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/1m-ultra-tough-micro-usb-cable/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/1m-ultra-tough-micro-usb-cable/1784437577400-dbfd3a8d.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>29.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>OZTECHM8</g:brand>
+
+    </item>
+    <item>
+      <g:id>110721643</g:id>
+      <title>REMAX - Cozybuds W29 Clip-On Bluetooth Wireless Earbuds - Black</title>
+      <description>REMAX - Cozybuds W29 Clip-On Bluetooth Wireless Earbuds - Black available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/remax-cozybuds-w29-clip-on-bluetooth-wireless-earbuds-black/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-cozybuds-w29-clip-on-bluetooth-wireless-earbuds-black/1779116625647-b41e67db.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-cozybuds-w29-clip-on-bluetooth-wireless-earbuds-black/1779116634227-e7d59afe.webp</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>99.00 AUD</g:price>
       <g:condition>new</g:condition>
       <g:brand>REMAX</g:brand>
+      <g:gtin>6954851235415</g:gtin>
+    </item>
+    <item>
+      <g:id>425222609228</g:id>
+      <title>30W Type c &amp; Usb Wall Charger</title>
+      <description>Type c &amp; Usb Wall Charger available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/45w-dual-type-c-fast-wall-charger/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596281566-9423c68b.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596276865-f281f7d0.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596278429-b0cb353e.webp</g:additional_image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596280017-8e7a5146.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>35.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>OZTECHM8</g:brand>
 
     </item>
     <item>
@@ -26,6 +54,18 @@
       <g:price>79.95 AUD</g:price>
       <g:condition>new</g:condition>
       <g:brand>WEKOME</g:brand>
+
+    </item>
+    <item>
+      <g:id>TM8-REMAX-CW10-225W-3IN1</g:id>
+      <title>REMAX CW10 22.5W 3-in-1 Foldable Magnetic Wireless Charger with Night Light</title>
+      <description>Foldable REMAX CW10 3-in-1 magnetic charger with night light, 15W phone charging, 5W earbud charging and 2.5W watch charging.</description>
+      <link>https://www.techm8australia.com/products/remax-cw10-22-5w-3-in-1-magnetic-wireless-charger/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/products/20261104/remax-cw10.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>99.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>REMAX</g:brand>
 
     </item>
     <item>
@@ -72,33 +112,6 @@
       <g:price>109.00 AUD</g:price>
       <g:condition>new</g:condition>
       <g:brand>Sony</g:brand>
-
-    </item>
-    <item>
-      <g:id>425222609228</g:id>
-      <title>30W Type c &amp; Usb Wall Charger</title>
-      <description>Type c &amp; Usb Wall Charger available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/45w-dual-type-c-fast-wall-charger/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596281566-9423c68b.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596276865-f281f7d0.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596278429-b0cb353e.webp</g:additional_image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/45w-dual-type-c-fast-wall-charger/1778596280017-8e7a5146.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>35.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>OZTECHM8</g:brand>
-
-    </item>
-    <item>
-      <g:id>59065</g:id>
-      <title>1M Ultra Tough Lightning Cable</title>
-      <description>1M ULTRA TOUGH MICRO-USB CABLE available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/1m-ultra-tough-micro-usb-cable/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/1m-ultra-tough-micro-usb-cable/1784437577400-dbfd3a8d.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>29.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>OZTECHM8</g:brand>
 
     </item>
     <item>
@@ -999,19 +1012,6 @@
       <g:condition>new</g:condition>
       <g:brand>Generic</g:brand>
       <g:gtin>2986000071500</g:gtin>
-    </item>
-    <item>
-      <g:id>110721643</g:id>
-      <title>REMAX - Cozybuds W29 Clip-On Bluetooth Wireless Earbuds - Black</title>
-      <description>REMAX - Cozybuds W29 Clip-On Bluetooth Wireless Earbuds - Black available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/remax-cozybuds-w29-clip-on-bluetooth-wireless-earbuds-black/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-cozybuds-w29-clip-on-bluetooth-wireless-earbuds-black/1779116625647-b41e67db.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/remax-cozybuds-w29-clip-on-bluetooth-wireless-earbuds-black/1779116634227-e7d59afe.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>99.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>REMAX</g:brand>
-      <g:gtin>6954851235415</g:gtin>
     </item>
     <item>
       <g:id>1026141</g:id>
