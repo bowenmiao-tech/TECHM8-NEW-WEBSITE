@@ -1,9 +1,40 @@
 {
-  "catalog_updated_at": "2026-12-30T04:38:45.675216+00:00",
+  "catalog_updated_at": "2026-12-31T01:47:40.217803+00:00",
   "total_products": 189,
   "indexable_products": 133,
   "limited_products": 56,
   "products": [
+    {
+      "id": 1578,
+      "slug": "tm8-car-8154",
+      "name": "MagSafe Car Phone Holder",
+      "indexable": false,
+      "score": 65,
+      "blockers": [
+        "description-under-40-characters"
+      ],
+      "warnings": []
+    },
+    {
+      "id": 93,
+      "slug": "wekome-wdc-123a-u-type-c-kinkong-raycor-fast-charging-cable",
+      "name": "WEKOME WDC-123a U-Type C Kinkong Raycor Fast Charging Cable",
+      "indexable": true,
+      "score": 100,
+      "blockers": [],
+      "warnings": []
+    },
+    {
+      "id": 1581,
+      "slug": "tm8-car-6989",
+      "name": "Car Phone Holder 2",
+      "indexable": true,
+      "score": 92,
+      "blockers": [],
+      "warnings": [
+        "description-under-90-characters"
+      ]
+    },
     {
       "id": 102,
       "slug": "1m-ultra-tough-micro-usb-cable",
@@ -56,17 +87,6 @@
       "warnings": [
         "description-under-90-characters"
       ]
-    },
-    {
-      "id": 1578,
-      "slug": "tm8-car-8154",
-      "name": "MagSafe Car Phone Holder",
-      "indexable": false,
-      "score": 65,
-      "blockers": [
-        "description-under-40-characters"
-      ],
-      "warnings": []
     },
     {
       "id": 2042,
@@ -405,15 +425,6 @@
       "warnings": []
     },
     {
-      "id": 93,
-      "slug": "wekome-wdc-123a-u-type-c-kinkong-raycor-fast-charging-cable",
-      "name": "WEKOME WDC-123a U-Type C Kinkong Raycor Fast Charging Cable",
-      "indexable": true,
-      "score": 100,
-      "blockers": [],
-      "warnings": []
-    },
-    {
       "id": 2044,
       "slug": "repairdesk-accessory-10383-wekome-yb06-wired-earphone-aux-in-ear",
       "name": "WEKOME YB06 Wired Earphone Aux IN EAR",
@@ -470,17 +481,6 @@
       "id": 84,
       "slug": "remax-pd-bt230-bt260-wireless-earbuds",
       "name": "Remax PD BT230/BT260 Wireless Earbuds",
-      "indexable": true,
-      "score": 92,
-      "blockers": [],
-      "warnings": [
-        "description-under-90-characters"
-      ]
-    },
-    {
-      "id": 1581,
-      "slug": "tm8-car-6989",
-      "name": "Car Phone Holder 2",
       "indexable": true,
       "score": 92,
       "blockers": [],

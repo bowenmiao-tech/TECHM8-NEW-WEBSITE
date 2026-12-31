@@ -5,6 +5,31 @@
     <link>https://www.techm8australia.com/shop.html</link>
     <description>TECHM8 products priced in Australian dollars.</description>
     <item>
+      <g:id>110681638</g:id>
+      <title>WEKOME WDC-123a U-Type C Kinkong Raycor Fast Charging Cable</title>
+      <description>WEKOME WDC-123a U-Type C Kinkong Raycor Fast Charging Cable available for online order and warehouse dispatch.</description>
+      <link>https://www.techm8australia.com/products/wekome-wdc-123a-u-type-c-kinkong-raycor-fast-charging-cable/</link>
+      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wdc-123a-u-type-c-kinkong-raycor-fast-charging-cable/1779757683334-f93b610d.webp</g:image_link>
+      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wdc-123a-u-type-c-kinkong-raycor-fast-charging-cable/1779757684459-314c9766.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>35.95 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>WEKOME</g:brand>
+      <g:gtin>6941027656044</g:gtin>
+    </item>
+    <item>
+      <g:id>TM8-CAR-6989</g:id>
+      <title>Car Phone Holder 2</title>
+      <description>Car Phone Holder. Universal smartphones.</description>
+      <link>https://www.techm8australia.com/products/tm8-car-6989/</link>
+      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/1663230099.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>35.00 AUD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Generic</g:brand>
+      <g:gtin>2988000069891</g:gtin>
+    </item>
+    <item>
       <g:id>59065</g:id>
       <title>1M Ultra Tough Lightning Cable</title>
       <description>1M ULTRA TOUGH MICRO-USB CABLE available for online order and warehouse dispatch.</description>
@@ -379,19 +404,6 @@
       <g:gtin>6941027648759</g:gtin>
     </item>
     <item>
-      <g:id>110681638</g:id>
-      <title>WEKOME WDC-123a U-Type C Kinkong Raycor Fast Charging Cable</title>
-      <description>WEKOME WDC-123a U-Type C Kinkong Raycor Fast Charging Cable available for online order and warehouse dispatch.</description>
-      <link>https://www.techm8australia.com/products/wekome-wdc-123a-u-type-c-kinkong-raycor-fast-charging-cable/</link>
-      <g:image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wdc-123a-u-type-c-kinkong-raycor-fast-charging-cable/1779757683334-f93b610d.webp</g:image_link>
-      <g:additional_image_link>https://fwlronvmgqzkleofriis.supabase.co/storage/v1/object/public/product-images/product-details/wekome-wdc-123a-u-type-c-kinkong-raycor-fast-charging-cable/1779757684459-314c9766.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>35.95 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>WEKOME</g:brand>
-      <g:gtin>6941027656044</g:gtin>
-    </item>
-    <item>
       <g:id>TM8-wk-d45-10w-dual-speaker-transparent-mecha-bluetooth-speaker-b</g:id>
       <title>WK D45 10W Dual Speaker Transparent Mecha Bluetooth Speaker-B</title>
       <description>WK D45 10W Dual Speaker Transparent Mecha Bluetooth Speaker-B available for online and warehouse dispatch.</description>
@@ -435,18 +447,6 @@
       <g:condition>new</g:condition>
       <g:brand>REMAX</g:brand>
 
-    </item>
-    <item>
-      <g:id>TM8-CAR-6989</g:id>
-      <title>Car Phone Holder 2</title>
-      <description>Car Phone Holder. Universal smartphones.</description>
-      <link>https://www.techm8australia.com/products/tm8-car-6989/</link>
-      <g:image_link>https://dghyt15qon7us.cloudfront.net/images/productTheme/Inventory/small/1663230099.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>35.00 AUD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Generic</g:brand>
-      <g:gtin>2988000069891</g:gtin>
     </item>
     <item>
       <g:id>6941027651469</g:id>
